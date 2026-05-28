@@ -1,0 +1,75 @@
+{
+  "name": "VOYA Café",
+  "short_name": "VOYA",
+  "description": "Tu experiencia de café favorita - Reserva, ordena y disfruta",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f0e8",
+  "theme_color": "#5a7a3a",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["food", "drink", "lifestyle"],
+  "lang": "es",
+  "dir": "ltr",
+  "screenshots": [
+    {
+      "src": "/screenshot-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Pantalla principal de VOYA Café"
+    },
+    {
+      "src": "/screenshot-menu.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Menú de VOYA Café"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Reservar Mesa",
+      "short_name": "Reservar",
+      "description": "Haz una reservación en VOYA Café",
+      "url": "/reservaciones",
+      "icons": [{ "src": "/icon-reserva.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Ver Menú",
+      "short_name": "Menú",
+      "description": "Explora nuestro menú",
+      "url": "/menu",
+      "icons": [{ "src": "/icon-menu.png", "sizes": "96x96" }]
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "theme_color": "#5a7a3a",
+  "maskable_icon": {
+    "background_color": "#f5f0e8",
+    "icons": [
+      "/icon-maskable.png"
+    ]
+  }
+}

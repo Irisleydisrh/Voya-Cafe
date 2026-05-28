@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-beige: #e8dcc8;
+    --color-brown: #8B5523;
+    --color-green: #5a7a3a;
+  }
+  html { scroll-behavior: smooth; }
+  
+  /* Modo claro */
+  body {
+    background-color: #faf8f4;
+    color: #5c3516;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+  
+  h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+  
+  /* Prevent overscroll/bounce on iOS */
+  html, body {
+    overscroll-behavior: none;
+  }
+  
+  /* Touch optimization */
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  /* Better touch targets */
+  button, a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* PWA animations */
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
+/* Dark mode */
+.dark body {
+  background-color: #111827 !important;
+  color: #f3f4f6 !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #374151 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+}
+
+.dark .input {
+  background-color: #374151 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #9ca3af !important;
+}
+
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4 {
+  color: #e5e7eb !important;
+}
+
+/* Componentes */
+@layer components {
+  .btn-primary {
+    @apply bg-voya-green text-white px-6 py-3 rounded-full font-medium
+           hover:bg-voya-green-dark transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+  .btn-secondary {
+    @apply bg-voya-brown text-white px-6 py-3 rounded-full font-medium
+           hover:bg-voya-brown-dark transition-all duration-300 shadow-md;
+  }
+  .btn-outline {
+    @apply border-2 border-voya-brown text-voya-brown px-6 py-3 rounded-full font-medium
+           hover:bg-voya-brown hover:text-white transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300;
+  }
+  
+  .dark .card {
+    @apply bg-gray-800 border border-gray-700;
+  }
+  
+  .badge {
+    @apply text-xs font-medium px-2.5 py-1 rounded-full;
+  }
+  .badge-green  { @apply bg-green-100 text-green-800; }
+  .badge-brown  { @apply bg-amber-100 text-amber-800; }
+  .badge-red    { @apply bg-red-100 text-red-800; }
+  
+  .input {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    background-color: white;
+    color: #1f2937;
+  }
+  
+  .input:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: #5a7a3a;
+  }
+  
+  .input::placeholder {
+    color: #92400e;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { @apply bg-beige-100; }
+::-webkit-scrollbar-thumb { @apply bg-voya-brown rounded-full; }
+
+/* Dark mode fixes */
+.dark .text-voya-brown,
+.dark .text-brown-900 {
+  color: #e5e7eb !important;
+}
+
+.dark .text-brown-600,
+.dark .text-brown-500,
+.dark .text-brown-400 {
+  color: #9ca3af !important;
+}
+
+.dark .bg-beige-50,
+.dark .bg-beige-100,
+.dark .bg-beige-200 {
+  background-color: #374151 !important;
+}
+
+.dark .bg-voya-beige {
+  background-color: #374151 !important;
+}
+
+.dark .bg-white {
+  background-color: #1f2937 !important;
+}
+
+.dark .border-beige-200,
+.dark .border-beige-300 {
+  border-color: #4b5563 !important;
+}
+
+.dark .from-voya-beige,
+.dark .to-beige-200 {
+  --tw-gradient-from: #374151;
+  --tw-gradient-to: #4b5563;
+}
+
+.dark .bg-gradient-to-br {
+  --tw-gradient-from: #1f2937;
+  --tw-gradient-to: #111827;
+}
